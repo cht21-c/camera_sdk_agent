@@ -1,0 +1,35 @@
+# ============================================================================
+# Camera SDK RAG Agent - Dependencies
+# Target: Python 3.11
+# ============================================================================
+
+# --- Vector Database ---
+qdrant-client>=1.9.0
+
+# --- RAG Framework ---
+llama-index>=0.12.0
+llama-index-vector-stores-qdrant>=0.4.0
+
+# --- Embedding Model ---
+sentence-transformers>=3.0.0
+torch>=2.3.0
+
+# --- BM25 / Hybrid Retrieval ---
+rank-bm25>=0.2.2
+
+# --- Agent Framework ---
+langgraph>=0.1.19
+langchain-core>=0.2.23
+langchain-openai>=0.1.0
+
+# --- LLM (DeepSeek via OpenAI-compatible API) ---
+
+# --- Document Parsing ---
+pymupdf>=1.24.0
+beautifulsoup4>=4.12.0
+markdown>=3.6
+
+# --- Utilities ---
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+loguru>=0.7.0
